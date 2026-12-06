@@ -1,8 +1,8 @@
 # Best One Line of Python
 
-[![Rank](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875/zenganteng0987/best-one-line-of-python/rank.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875)
-[![Score](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875/zenganteng0987/best-one-line-of-python/score.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875)
-[![Entries](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875/zenganteng0987/best-one-line-of-python/entries.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875)
+[![make.fun · u-mfnakmal-best-one-line-of-python-04eb5875](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-best-one-line-of-python-04eb5875)
+[![rank](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875/zenganteng0987/best-one-line-of-python/rank.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-best-one-line-of-python-04eb5875)
+[![reward](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875/zenganteng0987/best-one-line-of-python/reward.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-best-one-line-of-python-04eb5875)
 
 One line of Python that sorts file names the way a person would — `photo2.jpg` before `photo10.jpg` — by splitting each name on its digit runs and comparing the numbers as numbers.
 
