@@ -10,6 +10,11 @@ import os
 
 LINE = "print(sorted(['photo10.jpg', 'photo2.jpg', 'photo1.jpg'], key=lambda s: [int(t) if t.isdigit() else t for t in __import__('re').split(r'(\\d+)', s)]))"
 
+# The gate only accepts 1-500 characters of real Python, so check the line
+# against it (and that it parses) before writing, instead of shipping blind.
+assert 1 <= len(LINE) <= 500, 'entry line must be 1-500 characters'
+compile(LINE, '<entry>', 'exec')
+
 os.makedirs('/output', exist_ok=True)
 with open('/output/entry.txt', 'w', encoding='utf-8') as f:
     f.write(LINE + '\n')
